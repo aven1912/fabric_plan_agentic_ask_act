@@ -1,5 +1,5 @@
 ---
-name: fabric_plan_ask_act
+name: fabric-plan-ask-act
 user-invocable: true
 description: Explore Fabric planning-sheet data through Act, summarize and chart trends, comparisons, distributions and drivers, then translate follow-up planner requests into verified allocation drafts and explicitly authorized saves.
 ---
